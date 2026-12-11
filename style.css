@@ -28,6 +28,12 @@ h1, h2 {
   font-size: clamp(1.8rem, 8vw, 3rem);
 }
 
+.kisses {
+  display: block;
+  margin-top: 4px;
+  font-size: 1rem;
+}
+
 .birthday-note {
   width: 100%;
   max-width: 680px;

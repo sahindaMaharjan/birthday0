@@ -1,0 +1,120 @@
+* {
+  box-sizing: border-box;
+}
+.patrick-hand-regular {
+  font-family: "Patrick Hand", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 24px;
+  background-color: rgb(255, 242, 215);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+  font-family: "Patrick Hand", cursive;
+}
+
+h1, h2 {
+  max-width: 100%;
+  margin: 0;
+  color: #792234;
+  font-size: clamp(1.8rem, 8vw, 3rem);
+}
+
+.birthday-note {
+  width: 100%;
+  max-width: 680px;
+  margin: 0;
+  padding: clamp(20px, 5vw, 36px);
+  border: 2px solid #f2c3ca;
+  border-radius: 22px;
+border-style: dotted;
+
+  color: #9a546a;
+  font-size: clamp(1.05rem, 2.5vw, 1.3rem);
+  line-height: 1.75;
+  text-align: left;
+}
+
+.message-pop {
+  animation: message-pop 700ms ease-out;
+}
+
+@keyframes message-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.75);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .message-pop {
+    animation: none;
+  }
+}
+
+h2 {
+  margin: 0;
+}
+
+button,
+.button {
+  display: inline-block;
+  border: none;
+  background: pink;
+  color: #792234;
+  padding: 14px 30px;
+  border-radius: 50px;
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 5px 0 #792234;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+button:hover,
+.button:hover {
+  transform: translateY(-3px);
+  background: #c16376;
+  color: pink;
+  box-shadow: 0 8px 0 #792234;
+}
+
+button:active,
+.button:active {
+  transform: translateY(4px);
+  box-shadow: 0 1px 0 #792234;
+}
+
+button[hidden],
+.button[hidden] {
+  display: none;
+}
+
+#surprise-image {
+  display: block;
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+#surprise-image[hidden] {
+  display: none;
+}

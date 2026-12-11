@@ -4,6 +4,7 @@ const countdwn = document.getElementById("countdown");
 const surpriseImage = document.getElementById("surprise-image");
 const giftLink = document.getElementById("gift-link");
 const bdnote = document.getElementById("note");
+let noteShown = false;
 
 function animateMessage(text) {
   message.textContent = text;
@@ -13,6 +14,14 @@ function animateMessage(text) {
 }
 
 button.addEventListener("click", () => {
+  if (!noteShown) {
+    bdnote.hidden = false;
+    animateMessage("I love you.");
+    button.textContent = "click again plsss";
+    noteShown = true;
+    return;
+  }
+
   animateMessage("Make a wish & blow the candle babou");
   button.disabled = true;
   button.hidden = true;
